@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "prompt-sync": "^4.2.0"
+  },
+  "name": "prova-api-leandrorodrigues",
+  "version": "1.0.0",
+  "main": "loja.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
